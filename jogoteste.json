@@ -1,0 +1,171 @@
+{
+  "version" : 1,
+  "myFleet" : [ {
+    "category" : "Galeao",
+    "bearing" : "NORTH",
+    "position" : {
+      "row" : 1,
+      "column" : 4
+    },
+    "hits" : [ {
+      "row" : 1,
+      "column" : 4
+    }, {
+      "row" : 2,
+      "column" : 5
+    } ]
+  }, {
+    "category" : "Fragata",
+    "bearing" : "NORTH",
+    "position" : {
+      "row" : 6,
+      "column" : 1
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Nau",
+    "bearing" : "SOUTH",
+    "position" : {
+      "row" : 6,
+      "column" : 8
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Nau",
+    "bearing" : "SOUTH",
+    "position" : {
+      "row" : 7,
+      "column" : 5
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Caravela",
+    "bearing" : "SOUTH",
+    "position" : {
+      "row" : 1,
+      "column" : 2
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Caravela",
+    "bearing" : "WEST",
+    "position" : {
+      "row" : 5,
+      "column" : 3
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Caravela",
+    "bearing" : "SOUTH",
+    "position" : {
+      "row" : 7,
+      "column" : 3
+    },
+    "hits" : [ {
+      "row" : 7,
+      "column" : 3
+    } ]
+  }, {
+    "category" : "Barca",
+    "bearing" : "NORTH",
+    "position" : {
+      "row" : 3,
+      "column" : 0
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Barca",
+    "bearing" : "EAST",
+    "position" : {
+      "row" : 3,
+      "column" : 7
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Barca",
+    "bearing" : "WEST",
+    "position" : {
+      "row" : 1,
+      "column" : 9
+    },
+    "hits" : [ ]
+  }, {
+    "category" : "Barca",
+    "bearing" : "WEST",
+    "position" : {
+      "row" : 0,
+      "column" : 0
+    },
+    "hits" : [ ]
+  } ],
+  "alienFleet" : [ ],
+  "alienMoves" : [ {
+    "number" : 1,
+    "shots" : [ {
+      "row" : 0,
+      "column" : 3
+    }, {
+      "row" : 3,
+      "column" : 2
+    }, {
+      "row" : 6,
+      "column" : 6
+    } ],
+    "results" : [ {
+      "valid" : true,
+      "repeated" : false,
+      "fleet" : null,
+      "shipIndex" : null,
+      "sunk" : false
+    }, {
+      "valid" : true,
+      "repeated" : false,
+      "fleet" : null,
+      "shipIndex" : null,
+      "sunk" : false
+    }, {
+      "valid" : true,
+      "repeated" : false,
+      "fleet" : null,
+      "shipIndex" : null,
+      "sunk" : false
+    } ]
+  }, {
+    "number" : 2,
+    "shots" : [ {
+      "row" : 1,
+      "column" : 4
+    }, {
+      "row" : 2,
+      "column" : 5
+    }, {
+      "row" : 7,
+      "column" : 3
+    } ],
+    "results" : [ {
+      "valid" : true,
+      "repeated" : false,
+      "fleet" : "my",
+      "shipIndex" : 0,
+      "sunk" : false
+    }, {
+      "valid" : true,
+      "repeated" : false,
+      "fleet" : "my",
+      "shipIndex" : 0,
+      "sunk" : false
+    }, {
+      "valid" : true,
+      "repeated" : false,
+      "fleet" : "my",
+      "shipIndex" : 6,
+      "sunk" : false
+    } ]
+  } ],
+  "myMoves" : [ ],
+  "countInvalidShots" : 0,
+  "countRepeatedShots" : 0,
+  "countHits" : 3,
+  "countSinks" : 0,
+  "moveNumber" : 3
+}
